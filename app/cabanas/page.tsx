@@ -17,7 +17,7 @@ const cabins = [
   {
     titleKey: 'cabin2Title',
 
-    unitSlug: 'cabana-para-2-xkbp7',
+    unitSlug: 'cabana-para-2-personas',
 
     descriptionKey: 'cabin2Description',
     detailsKey: 'cabin2Details',
@@ -80,7 +80,7 @@ const cabins = [
   {
     titleKey: 'cabin4Title',
 
-    unitSlug: 'cabana-para-4-personas-fedqr',
+    unitSlug: 'cabana-para-4-personas',
 
     descriptionKey: 'cabin4Description',
     detailsKey: 'cabin4Details',
@@ -149,7 +149,7 @@ const cabins = [
   {
     titleKey: 'cabin6Title',
 
-    unitSlug: 'cabana-para-6-personas-v8ujy',
+    unitSlug: 'cabana-para-6-personas',
 
     descriptionKey: 'cabin6Description',
     detailsKey: 'cabin6Details',
