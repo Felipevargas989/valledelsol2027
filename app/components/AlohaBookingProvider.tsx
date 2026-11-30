@@ -146,6 +146,16 @@ function cargarWidget(): Promise<AlohaWidgetApi> {
     script.async = true;
     script.setAttribute('data-key', LLAVE_DEL_WIDGET);
     script.setAttribute('data-launcher', 'none');
+    /*
+     * PASOS DE LA RESERVA PARA TAG MANAGER (30-11-2026)
+     * Con data-datalayer el widget avisa cada paso al dataLayer como
+     * aloha_widget_<paso>: unit_viewed (abrió una cabaña), quote_ready (vio
+     * el precio), checkout_started (dejó sus datos), payment_started (abrió
+     * el pago) y booking_confirmed. Ninguno lleva datos del huésped. Sirve
+     * para saber en qué paso se va la gente; la reserva pagada se sigue
+     * contando una sola vez, con reserva_pagada, más abajo.
+     */
+    script.setAttribute('data-datalayer', '');
     script.onload = listo;
     script.onerror = () => {
       script.remove();
