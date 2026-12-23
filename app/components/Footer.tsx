@@ -236,6 +236,12 @@ export default function Footer() {
         {/* COPYRIGHT */}
         <div className="border-t border-gray-800 mt-12 pt-6 text-center text-gray-500 text-sm">
           {t('rights')} {t('madeWith')}
+          <Link
+            href="/privacidad"
+            className="block mt-2 hover:text-white transition"
+          >
+            {t('privacy')}
+          </Link>
         </div>
 
       </footer>
